@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "type": "profile",
+  "scope": "pc",
+  "profile": "passport",
+  "engine": "5.4.9",
+  "runtime_api": 1,
+  "ui_api": 1,
+  "action_api": 1,
+  "presentation": {
+    "endpoint": "display.primary",
+    "stack": "lvgl-rgb565",
+    "components": [
+      "column",
+      "text",
+      "status",
+      "progress",
+      "action"
+    ],
+    "actions": [
+      "primary",
+      "secondary"
+    ],
+    "glyph_set": "portable-ascii-v1",
+    "minimum_width": 192,
+    "minimum_height": 248
+  },
+  "renderer": "pc-raster-v1",
+  "screen": [
+    240,
+    320
+  ],
+  "viewport": [
+    24,
+    48,
+    192,
+    248
+  ],
+  "input": {
+    "UP": "previous",
+    "DOWN": "next",
+    "OK_SHORT": "activate"
+  },
+  "logical_input": [
+    "next",
+    "previous",
+    "activate"
+  ],
+  "hardware_capabilities": [],
+  "pc_vm_bytes": 32768,
+  "device_vm_bytes": 20480,
+  "instructions": 20000,
+  "c_calls": 32,
+  "source_bytes": 8192,
+  "default_duration_ms": 60000,
+  "builtin": "examples/lua/countdown/product.lua"
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "type": "profile",
+  "scope": "pc",
+  "profile": "r42",
+  "engine": "5.4.9",
+  "runtime_api": 1,
+  "ui_api": 1,
+  "action_api": 1,
+  "presentation": {
+    "endpoint": "display.primary",
+    "stack": "mono",
+    "components": [
+      "column",
+      "text",
+      "status",
+      "progress",
+      "action"
+    ],
+    "actions": [
+      "primary",
+      "secondary"
+    ],
+    "glyph_set": "portable-ascii-v1",
+    "minimum_width": 184,
+    "minimum_height": 124
+  },
+  "renderer": "pc-raster-v1",
+  "screen": [
+    400,
+    300
+  ],
+  "viewport": [
+    12,
+    46,
+    376,
+    216
+  ],
+  "input": {
+    "BOOT_SHORT": "next",
+    "BOOT_LONG": "previous",
+    "KEY_SHORT": "activate"
+  },
+  "logical_input": [
+    "next",
+    "previous",
+    "activate"
+  ],
+  "hardware_capabilities": [],
+  "pc_vm_bytes": 49152,
+  "device_vm_bytes": 49152,
+  "instructions": 20000,
+  "c_calls": 32,
+  "source_bytes": 8192,
+  "default_duration_ms": 60000,
+  "builtin": "examples/lua/countdown/product.lua"
+}

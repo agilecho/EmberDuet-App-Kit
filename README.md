@@ -13,6 +13,8 @@ python3 -B tools/preview.py --profile passport \
 
 计数从 `0` 变为 `1`，切换焦点后，确认会把它清零。输出为逐帧 JSON。使用 `--profile r42` 预演 R42，使用 `--frames` 导出 PNG。如果 EmberDuet 在别处，传入 `--emberduet-root`。如果已下载源码归档，传入 `--lua-archive` 可离线试跑。 [开发指南](docs/开发指南.md) · [Lua 官方源包](https://www.lua.org/ftp/)
 
+选目标设备时，先查板型的屏幕、按键和 Lua 限额。准备发到设备时，再核对实际构建、应用包兼容性和授权。 [固件规格与部署预检](docs/固件规格与部署预检.md)
+
 ## 用 AI 开发
 
 在本项目根目录打开支持项目 Skill 的编码工具，调用 `$emberduet-app-develop`。其他工具也可直接读取同一份 Skill 文件。
