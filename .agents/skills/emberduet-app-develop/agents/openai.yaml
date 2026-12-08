@@ -1,0 +1,4 @@
+interface:
+  display_name: "EmberDuet 应用开发"
+  short_description: "使用 EmberDuet Lua 宿主开发应用，验证模板、按键和画面"
+  default_prompt: "用 $emberduet-app-develop 从模板写一个 Lua 应用并在 Passport 和 R42 上预演。"
